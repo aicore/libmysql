@@ -63,6 +63,6 @@
   },
   "dependencies": {
     "@aicore/libcommonutils": "1.0.20",
-    "mysql2": "3.24.3"
+    "mysql2": "3.25.0"
   }
 }
