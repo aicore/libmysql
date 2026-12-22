@@ -55,10 +55,10 @@
     "chai": "5.3.3",
     "cli-color": "2.0.4",
     "documentation": "14.0.3",
-    "eslint": "9.39.2",
+    "eslint": "9.39.5",
     "glob": "11.1.0",
     "husky": "9.1.7",
-    "mocha": "11.7.5",
+    "mocha": "11.8.2",
     "nyc": "17.1.0"
   },
   "dependencies": {
